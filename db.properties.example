@@ -1,0 +1,8 @@
+# Copy this file to db.properties and update the values for your local MySQL server.
+# db.properties is listed in .gitignore so your credentials are never committed to GitHub.
+
+db.host=localhost
+db.port=3306
+db.name=hospital_management_system
+db.username=YOUR_MYSQL_USERNAME
+db.password=YOUR_MYSQL_PASSWORD

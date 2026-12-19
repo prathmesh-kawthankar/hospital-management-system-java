@@ -1,0 +1,56 @@
+# Compiled Java output and build artifacts
+bin/
+out/
+build/
+target/
+*.class
+*.jar
+# Local JDBC driver (download MySQL Connector/J 8.4.0 locally; see README.md)
+lib/*.jar
+
+# Local database credentials, environment files, and secrets
+db.properties
+config.properties
+local.properties
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.p12
+*secret*
+*credentials*
+
+# Temporary test files and scratch output
+tmp/
+temp/
+scratch/
+test-output/
+*.tmp
+*.bak
+*.swp
+*~
+
+# Logs
+*.log
+logs/
+
+# IDE-specific personal settings (keep shared .vscode/launch.json)
+.vscode/*
+!.vscode/launch.json
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Local extension/agent runtime hooks
+.github/modernize/
+
+# Operating system temporary files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+._*
